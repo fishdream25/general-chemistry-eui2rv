@@ -5,7 +5,8 @@
   "details": {
     "level": "Undergraduate",
     "subject": "Chemistry",
-    "subtitle": "CHEM107"
+    "subtitle": "CHEM107",
+    "description": "An introductory, two-semester general chemistry course covering 19 chapters — from measurement and atomic structure through nuclear chemistry."
   },
   "createdAt": "2026-11-02T00:48:32.683Z",
   "schemaVersion": 3,
