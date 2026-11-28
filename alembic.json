@@ -2,6 +2,11 @@
   "packageId": "pkg-general-chemistry-tneui2rv",
   "title": "General Chemistry",
   "license": "CC-BY-4.0",
+  "details": {
+    "level": "Undergraduate",
+    "subject": "Chemistry",
+    "subtitle": "CHEM107"
+  },
   "createdAt": "2026-11-02T00:48:32.683Z",
   "schemaVersion": 3,
   "units": [
