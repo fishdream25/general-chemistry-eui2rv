@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" data-template="cards" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="generator" content="orz-site front page">
+<title>General Chemistry</title>
+<meta name="description" content="An introductory, two-semester general chemistry course covering 19 chapters — from measurement and atomic structure through nuclear chemistry.">
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:500 700;font-display:swap;src:url(orz-site-fonts/BricolageGrotesque-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:500 700;font-display:swap;src:url(orz-site-fonts/BricolageGrotesque-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root{color-scheme: light;
+  --bg:#fbfbf8; --surface:#ffffff; --surface-2:#f7f8f3; --surface-3:#f1f4ec; --wash:#f1f7ec;
+  --border:#e7e7df; --border-strong:#d6d8cb; --border-soft:#eeeee7;
+  --text:#1b1d1a; --soft:#52574d; --muted:#626659; --heading:#18211a;
+  --accent:#5f9e44; --accent-strong:#356a2a; --on-accent:#ffffff;
+  --link:#356a2a; --link-hover:#244c1c; --chip-bg:#f1f7ec; --chip-border:#cfe0c3;
+  --focus:#356a2a; --select:#d9ebcd;
+  --shadow:0 1px 2px rgba(20,30,15,.04), 0 10px 30px -12px rgba(20,30,15,.14);
+  --shadow-soft:0 1px 2px rgba(20,30,15,.04), 0 6px 18px -10px rgba(20,30,15,.12);
+  --font-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --font-title:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --font-body:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --display-weight:650; --display-track:-0.02em;}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-color:var(--border-strong) var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:1rem;line-height:1.6;
+  font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+::selection{background:var(--select);color:var(--text)}
+h1,h2,h3{color:var(--heading);margin:0;text-wrap:balance}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:var(--link);text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:.2em;
+  text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+a:hover{color:var(--link-hover);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:.75rem;top:.75rem;transform:translateY(-300%);z-index:20;background:var(--surface);color:var(--link);padding:.6rem .9rem;border:2px solid var(--focus);border-radius:8px}
+.skip:focus{transform:none}
+.tap{display:inline-block;padding-block:.25rem}
+.ic{width:1.05em;height:1.05em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em}
+.badge{display:inline-flex;align-items:center;gap:.4em;padding:.2em .6em;border:1px solid var(--border-strong);border-radius:6px;
+  font:600 .8rem/1.4 var(--font-body);color:var(--text);text-decoration:none;background:var(--surface)}
+.badge b{font-weight:700;letter-spacing:.03em}
+a.badge:hover{border-color:var(--accent);color:var(--text)}
+.cite{font-size:.875rem;color:var(--soft);line-height:1.55}
+.print-url{display:none}
+.latest{margin-top:1rem;padding:.85rem 1rem;border-radius:10px;background:var(--wash);border:1px solid var(--chip-border)}
+.latest h3{font:600 .9rem/1.4 var(--font-body);color:var(--soft)}
+.latest p{margin-top:.25rem}
+a.tl{color:var(--heading);text-decoration-color:var(--border-strong)}
+a.tl:hover{color:var(--link-hover);text-decoration-color:currentColor}
+.credit{font-size:.84rem;color:var(--muted)}
+.credit a{display:inline-flex;align-items:center;gap:.45em;color:var(--muted);text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
+.credit a:hover{color:var(--link-hover)}
+.credit .orz-logo{height:.95em;width:auto;aspect-ratio:170/90;flex:none}
+.credit a span{text-decoration:inherit}
+@media print{
+  @page{margin:14mm 14mm 16mm}
+  :root{--bg:#fff;--surface:#fff;--surface-2:#fff;--surface-3:#fff;--wash:#fff;--text:#000;--soft:#333;--muted:#444;--heading:#000;
+    --link:#000;--link-hover:#000;--border:#bbb;--border-strong:#888;--border-soft:#ccc;--chip-bg:#fff;--chip-border:#999;
+    --shadow:none;--shadow-soft:none;color-scheme:light}
+  body{font-size:10.5pt;line-height:1.45}
+  a{text-decoration:none}
+  .skip,.jumpbar,.no-print{display:none!important}
+  .print-url{display:block;font-size:9pt;color:#333}
+  h2,h3{break-after:avoid}
+  li,tr,.card{break-inside:avoid}
+}
+
+
+.wrap{max-width:76rem;margin:0 auto;padding-inline:clamp(1rem,4vw,2.5rem)}
+.mast{padding-block:clamp(1.5rem,4vw,2.6rem) clamp(1.1rem,3vw,1.8rem)}
+.mast .wrap{display:grid;grid-template-columns:1fr auto;gap:.8rem 3rem;align-items:end}
+.mast h1{font-family:var(--font-display);font-weight:var(--display-weight);letter-spacing:var(--display-track);font-size:clamp(2rem,5vw,2.9rem);line-height:1.05}
+.meta{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin-top:.55rem;color:var(--soft)}
+.who{text-align:right;color:var(--soft);font-size:.92rem;line-height:1.45}
+.who b{color:var(--text);font-weight:600}
+.strip{background:var(--wash);border-block:1px solid var(--chip-border)}
+.strip .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.5rem;padding-block:1rem}
+.strip h2{font-family:var(--font-display);font-weight:var(--display-weight);font-size:1.15rem;letter-spacing:var(--display-track);line-height:1.2}
+.strip h2 small{display:block;font:500 .85rem/1.4 var(--font-body);color:var(--soft);margin-top:.15rem;letter-spacing:0}
+.strip ul{display:flex;flex-wrap:wrap;gap:.5rem}
+.strip .latest{flex-basis:100%;margin-top:0;background:var(--surface)}
+.pill{display:inline-flex;align-items:center;gap:.5rem;min-height:2.6rem;padding:.45rem .95rem;border-radius:999px;background:var(--surface);
+  border:1px solid var(--chip-border);color:var(--text);text-decoration:none;font-weight:600;font-size:.95rem;box-shadow:var(--shadow-soft)}
+.pill .ic{color:var(--accent)}
+.pill:hover{color:var(--text);border-color:var(--accent)}
+main{padding-block:clamp(1.6rem,4vw,2.6rem) 1rem}
+.h2row{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.h2row h2{font-family:var(--font-display);font-weight:var(--display-weight);font-size:1.45rem;letter-spacing:var(--display-track)}
+.h2row span{color:var(--muted);font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:.9rem}
+.card{display:flex;flex-direction:column;gap:.75rem;padding:1rem 1.05rem 1.05rem;background:var(--surface);border:1px solid var(--border);border-radius:13px;
+  box-shadow:var(--shadow-soft);transition:border-color .16s ease,box-shadow .16s ease}
+.card:hover{border-color:var(--border-strong);box-shadow:var(--shadow)}
+.card .no{font:600 .82rem/1.2 var(--font-body);color:var(--muted)}
+.card h3{font-family:var(--font-title);font-weight:600;font-size:1.08rem;line-height:1.3;margin-top:.2rem}
+.card h3 a{padding-block:.2rem;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.card ul{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.chip{display:inline-flex;align-items:center;gap:.4rem;min-height:2.25rem;padding:.3rem .7rem;border-radius:8px;background:var(--chip-bg);
+  border:1px solid var(--chip-border);color:var(--link);text-decoration:none;font-size:.88rem;font-weight:600}
+.chip:hover{border-color:var(--accent);color:var(--link-hover)}
+.lower{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1.25rem 3rem;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border)}
+.lower h2{font-family:var(--font-display);font-weight:var(--display-weight);font-size:1.1rem;letter-spacing:var(--display-track);margin-bottom:.55rem}
+.lower p+p{margin-top:.5rem}
+.desc{max-width:62ch;color:var(--soft)}
+.more{display:inline-flex;align-items:center;gap:.4rem;margin-top:.55rem;padding:.3rem 0;font-weight:600}
+.role{color:var(--soft)}
+footer{margin-top:2.5rem;border-top:1px solid var(--border);background:var(--surface-2)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem 2rem;padding-block:1.2rem 1.6rem;font-size:.9rem;color:var(--soft)}
+footer .lic{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+@media (max-width:40rem){
+  .mast .wrap{grid-template-columns:1fr}
+  .who{text-align:left}
+  .strip ul{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .pill{justify-content:flex-start;width:100%}
+  .lower{grid-template-columns:1fr}
+}
+@media print{
+  .wrap{max-width:none;padding:0}
+  .strip{border:0}.strip .wrap{padding-block:4pt}
+  .pill{box-shadow:none;min-height:0;padding:1pt 6pt}
+  .grid{grid-template-columns:repeat(3,1fr);gap:5pt}
+  .card{box-shadow:none;padding:5pt 6pt;gap:3pt}
+  .chip{min-height:0;padding:0 4pt;font-size:8pt}
+  .chip .ic{display:none}
+  .lower{margin-top:10pt;padding-top:8pt}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#chapters">Skip to chapters</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-slides" viewBox="0 0 24 24"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></symbol><symbol id="i-practice" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol><symbol id="i-syllabus" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></defs></svg>
+<header class="mast">
+  <div class="wrap">
+    <div><h1>General Chemistry</h1><p class="meta"><span>CHEM107</span><span>Undergraduate</span></p><p class="print-url">Online: https://fishdream25.github.io/general-chemistry-eui2rv/</p></div>
+    <p class="who"><b>Dr. Yu Wang</b><br>University of Louisiana at Lafayette</p>
+  </div>
+</header>
+<section class="strip" aria-labelledby="sem-h">
+  <div class="wrap">
+    <h2 id="sem-h">This semester<small>Fall 2026</small></h2>
+    <ul><li><a class="pill" href="home.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-syllabus"/></svg>Welcome</a></li></ul>
+  </div>
+</section>
+<main class="wrap" id="main">
+  <section id="chapters" aria-labelledby="ch-h">
+    <div class="h2row"><h2 id="ch-h">Chapters</h2>
+      <span>19 chapters · a title opens its study guide</span></div>
+    <ol class="grid"><li class="card"><div><p class="no">Chapter 1</p><h3><a class="tl" href="study-guide/introduction.md.html">Introduction to Chemistry<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/introduction.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Introduction to Chemistry</span></a></li><li><a class="chip" href="practice/introduction.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Introduction to Chemistry</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 2</p><h3><a class="tl" href="study-guide/atoms-molecules-ions.md.html">Atoms, Molecules, and Ions<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/atoms-molecules-ions.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Atoms, Molecules, and Ions</span></a></li><li><a class="chip" href="practice/atoms-molecules-ions.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Atoms, Molecules, and Ions</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 3</p><h3><a class="tl" href="study-guide/stoichiometry.md.html">Stoichiometry<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/stoichiometry.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Stoichiometry</span></a></li><li><a class="chip" href="practice/stoichiometry.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Stoichiometry</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 4</p><h3><a class="tl" href="study-guide/aqueous-reactions.md.html">Reactions in Aqueous Solution<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/aqueous-reactions.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Reactions in Aqueous Solution</span></a></li><li><a class="chip" href="practice/aqueous-reactions.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Reactions in Aqueous Solution</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 5</p><h3><a class="tl" href="study-guide/gases.md.html">Gases<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/gases.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Gases</span></a></li><li><a class="chip" href="practice/gases.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Gases</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 6</p><h3><a class="tl" href="study-guide/thermochemistry.md.html">Thermochemistry<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/thermochemistry.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Thermochemistry</span></a></li><li><a class="chip" href="practice/thermochemistry.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Thermochemistry</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 7</p><h3><a class="tl" href="study-guide/quantum-theory.md.html">The Electronic Structure of Atoms<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/quantum-theory.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: The Electronic Structure of Atoms</span></a></li><li><a class="chip" href="practice/quantum-theory.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: The Electronic Structure of Atoms</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 8</p><h3><a class="tl" href="study-guide/periodic-table.md.html">The Periodic Table<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/periodic-table.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: The Periodic Table</span></a></li><li><a class="chip" href="practice/periodic-table.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: The Periodic Table</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 9</p><h3><a class="tl" href="study-guide/chemical-bonding.md.html">Chemical Bonding — The Covalent Bond<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/chemical-bonding.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Chemical Bonding — The Covalent Bond</span></a></li><li><a class="chip" href="practice/chemical-bonding.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Chemical Bonding — The Covalent Bond</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 10</p><h3><a class="tl" href="study-guide/molecular-geometry.md.html">Molecular Geometry and Hybridization<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/molecular-geometry.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Molecular Geometry and Hybridization</span></a></li><li><a class="chip" href="practice/molecular-geometry.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Molecular Geometry and Hybridization</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 11</p><h3><a class="tl" href="study-guide/intermolecular-forces.md.html">Intermolecular Forces, Liquids, and Solids<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/intermolecular-forces.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Intermolecular Forces, Liquids, and Solids</span></a></li><li><a class="chip" href="practice/intermolecular-forces.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Intermolecular Forces, Liquids, and Solids</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 12</p><h3><a class="tl" href="study-guide/solutions.md.html">Physical Properties of Solutions<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/solutions.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Physical Properties of Solutions</span></a></li><li><a class="chip" href="practice/solutions.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Physical Properties of Solutions</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 13</p><h3><a class="tl" href="study-guide/chemical-kinetics.md.html">Chemical Kinetics<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/chemical-kinetics.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Chemical Kinetics</span></a></li><li><a class="chip" href="practice/chemical-kinetics.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Chemical Kinetics</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 14</p><h3><a class="tl" href="study-guide/chemical-equilibrium.md.html">Chemical Equilibrium<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/chemical-equilibrium.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Chemical Equilibrium</span></a></li><li><a class="chip" href="practice/chemical-equilibrium.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Chemical Equilibrium</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 15</p><h3><a class="tl" href="study-guide/acids-and-bases.md.html">Acids and Bases<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/acids-and-bases.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Acids and Bases</span></a></li><li><a class="chip" href="practice/acids-and-bases.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Acids and Bases</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 16</p><h3><a class="tl" href="study-guide/acid-base-equilibria.md.html">Acid-Base Equilibria and Solubility Equilibria<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/acid-base-equilibria.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Acid-Base Equilibria and Solubility Equilibria</span></a></li><li><a class="chip" href="practice/acid-base-equilibria.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Acid-Base Equilibria and Solubility Equilibria</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 17</p><h3><a class="tl" href="study-guide/thermodynamics.md.html">Entropy, Free Energy, and Equilibrium<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/thermodynamics.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Entropy, Free Energy, and Equilibrium</span></a></li><li><a class="chip" href="practice/thermodynamics.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Entropy, Free Energy, and Equilibrium</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 18</p><h3><a class="tl" href="study-guide/electrochemistry.md.html">Redox Reactions and Electrochemistry<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/electrochemistry.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Redox Reactions and Electrochemistry</span></a></li><li><a class="chip" href="practice/electrochemistry.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Redox Reactions and Electrochemistry</span></a></li></ul></li>
+<li class="card"><div><p class="no">Chapter 19</p><h3><a class="tl" href="study-guide/nuclear-chemistry.md.html">Nuclear Chemistry<span class="vh">: study guide</span></a></h3></div><ul><li><a class="chip" href="slides/nuclear-chemistry.slides.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-slides"/></svg><span>Slides</span><span class="vh">: Nuclear Chemistry</span></a></li><li><a class="chip" href="practice/nuclear-chemistry.md.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-practice"/></svg><span>Practice questions</span><span class="vh">: Nuclear Chemistry</span></a></li></ul></li></ol>
+  </section>
+  <div class="lower">
+    <section aria-labelledby="about-h">
+      <h2 id="about-h">About this course</h2>
+      <p class="desc">An introductory, two-semester general chemistry course covering 19 chapters — from measurement and atomic structure through nuclear chemistry.</p>
+      <a class="more no-print" href="README.md.html">Read the full page<span class="vh">: About this course</span> <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    </section>
+    <section aria-labelledby="ins-h">
+      <h2 id="ins-h">Instructor</h2>
+      <p><b>Dr. Yu Wang</b></p><p class="role">Associate Professor · University of Louisiana at Lafayette</p><p>This is a test page</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="lic"><a class="badge" href="LICENSE" rel="license" data-licence="CC-BY-4.0"><b>Creative Commons Attribution 4.0</b><span>Licence</span></a><span class="cite">Dr. Yu Wang (2026). General Chemistry. <a class="tap" href="https://fishdream25.github.io/general-chemistry-eui2rv/">fishdream25.github.io/general-chemistry-eui2rv/</a></span></div>
+    <div class="lic"><span class="no-print"><a class="tap" href="https://alembic.orz.how/p/pkg-general-chemistry-tneui2rv">Adapt this course</a></span><span>Updated <time datetime="2026-11-28">28 November 2026</time></span><p class="credit"><a class="tap" href="https://alembic.orz.how"><svg class="orz-logo" viewBox="0 3 170 90" aria-hidden="true" focusable="false"><defs><mask id="orz-cut"><path d="M 20,23 C 33,16 57,17 84,13 C 111,8 137,4 153,6 C 165,7 170,13 169,25 L 167,66 C 166,79 159,87 146,89 C 121,93 92,92 60,91 C 41,90 27,92 16,89 C 6,86 1,79 1,67 L 1,50 C 1,35 7,25 20,23 Z" fill="#fff"/><path d="M37.81 80.31Q30.44 80.31 24.50 77Q18.56 73.69 15.25 67.75Q11.94 61.81 11.94 54.19L11.94 54.19Q11.94 41.69 21.13 35.56Q30.31 29.44 43.69 29.44L43.69 29.44Q49.81 29.44 55.13 32.44Q60.44 35.44 63.69 41.06Q66.94 46.69 66.94 54.06L66.94 54.06Q66.94 62.06 62.81 68Q58.69 73.94 52 77.13Q45.31 80.31 37.81 80.31L37.81 80.31ZM36.44 73.19Q48.06 73.19 54.06 67.94Q60.06 62.69 60.06 52.56L60.06 52.56Q60.06 45.69 55.38 40.69Q50.69 35.69 42.31 35.69L42.31 35.69Q36.69 35.69 30.94 37.81Q25.19 39.94 21.44 44.19Q17.69 48.44 17.69 54.44L17.69 54.44Q17.69 59.44 20.19 63.75Q22.69 68.06 27 70.63Q31.31 73.19 36.44 73.19L36.44 73.19ZM87.94 80.19Q82.81 70.19 79.88 56.69Q76.94 43.19 76.94 33.31L76.94 33.31Q76.94 29.44 78.69 28.31L78.69 28.31Q79.69 27.69 80.19 27.69L80.19 27.69Q81.06 27.69 81.50 29.06Q81.94 30.44 82.44 34.06L82.44 34.06L83.06 38.56Q84.44 31.81 88.38 27.88Q92.31 23.94 98.06 23.94L98.06 23.94Q104.44 23.94 107.56 26.38Q110.69 28.81 110.69 34.44L110.69 34.44Q104.44 31.44 99.31 31.44L99.31 31.44Q94.44 31.44 90.94 34.06Q87.44 36.69 86.06 41.81L86.06 41.81Q84.94 45.31 84.94 48.44L84.94 48.44Q84.94 51.81 85.88 54.75Q86.81 57.69 88.81 61.94L88.81 61.94Q90.69 66.31 91.75 69.44Q92.81 72.56 92.94 76.19L92.94 76.19Q92.94 78.31 91.44 79.25Q89.94 80.19 87.94 80.19L87.94 80.19ZM160.56 66.19Q163.06 68.06 163.06 70.19L163.06 70.19Q163.06 73.56 157.31 75.81Q151.56 78.06 144.31 79.13Q137.06 80.19 132.81 80.19L132.81 80.19Q128.06 80.19 123.75 78.63Q119.44 77.06 119.44 73.19L119.44 73.19Q119.44 69.44 123.63 63.44Q127.81 57.44 133.69 51.19L133.69 51.19L117.56 51.19Q116.31 51.19 116.31 48.94L116.31 48.94Q116.31 47.19 116.69 46.50Q117.06 45.81 117.69 45.69Q118.31 45.56 120.06 45.56L120.06 45.56L139.31 45.56Q143.94 39.69 146.38 35.50Q148.81 31.31 148.81 27.69L148.81 27.69Q148.81 24.06 146.31 21.19L146.31 21.19Q142.44 20.44 138.81 20.44L138.81 20.44Q131.94 20.44 127.19 22.75Q122.44 25.06 121.94 28.81L121.94 28.81Q119.06 28.81 118.13 27.81Q117.19 26.81 117.19 24.44L117.19 24.44Q117.19 21.94 119.75 19.63Q122.31 17.31 126.94 15.88Q131.56 14.44 137.31 14.44L137.31 14.44Q142.06 14.44 147.31 15.56L147.31 15.56Q150.56 16.19 152.81 19.69Q155.06 23.19 155.06 27.44L155.06 27.44Q155.06 31.19 152.75 35.31Q150.44 39.44 145.94 45.56L145.94 45.56L152.06 45.56Q156.81 45.56 158.38 46.06Q159.94 46.56 159.94 48.06L159.94 48.06Q159.94 49.31 159.13 50.19Q158.31 51.06 157.44 51.06L157.44 51.06L140.19 51.06Q134.06 57.94 130.81 63.25Q127.56 68.56 128.19 70.81L128.19 70.81Q128.69 73.19 135.94 74.06L135.94 74.06Q144.06 74.06 149.69 72.13Q155.31 70.19 160.56 66.19L160.56 66.19Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/></mask></defs><path d="M 20,23 C 33,16 57,17 84,13 C 111,8 137,4 153,6 C 165,7 170,13 169,25 L 167,66 C 166,79 159,87 146,89 C 121,93 92,92 60,91 C 41,90 27,92 16,89 C 6,86 1,79 1,67 L 1,50 C 1,35 7,25 20,23 Z" fill="#96d969" stroke="#5f8f44" stroke-width="2.5" stroke-opacity=".55" mask="url(#orz-cut)"/></svg><span>Made with Alembic</span></a></p></div>
+  </div>
+</footer>
+</body>
+</html>
