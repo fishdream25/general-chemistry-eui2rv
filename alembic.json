@@ -95,5 +95,11 @@
       "title": "Fall 2026"
     }
   ],
-  "currentTerm": "fall-2026"
+  "currentTerm": "fall-2026",
+  "pages": [
+    {
+      "path": "pages/test-page.md",
+      "title": "test page"
+    }
+  ]
 }
