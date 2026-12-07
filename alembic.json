@@ -92,14 +92,16 @@
   "terms": [
     {
       "slug": "fall-2026",
-      "title": "Fall 2026"
+      "title": "Fall 2026",
+      "items": [
+        {
+          "id": "syllabus",
+          "kind": "syllabus",
+          "title": "Syllabus — Fall 2026",
+          "on": true
+        }
+      ]
     }
   ],
-  "currentTerm": "fall-2026",
-  "pages": [
-    {
-      "path": "pages/test-page.md",
-      "title": "test page"
-    }
-  ]
+  "currentTerm": "fall-2026"
 }
