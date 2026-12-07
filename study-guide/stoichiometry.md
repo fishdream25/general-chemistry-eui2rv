@@ -14,7 +14,7 @@ title: Chapter 3: Stoichiometry
 - Determine the limiting reagent, theoretical yield, and percent yield.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-3mnlt90v]}}
 
 Chapter 2 taught you to write a correct formula. This chapter makes formulas quantitative. The problem it solves is a practical one: chemistry happens between *particles*, in whole-number ratios, but you cannot count particles — you can only weigh them. ==The mole is the unit that bridges those two worlds, and every calculation in this chapter, and in most of the rest of the course, passes through it.==
 
@@ -454,13 +454,13 @@ $$\ce{CO2}\ \text{left}=25.95-18.71=7.24\ \text{mol}\ \Rightarrow\ 7.24\,\text{m
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-2uvwms0w]}}
 
 ==Every calculation in this chapter routes through the mole: molar mass converts a formula into grams per mole, mole ratios from a balanced equation convert one substance's amount into another's, and limiting-reagent and yield analysis is that same mole-ratio logic applied when reactants are not present in stoichiometric proportions, or when the actual yield falls short of the theoretical yield.==
 
 The dependencies run backwards as much as forwards. This chapter cannot start without Chapter 2's correct formulas, and it cannot proceed without Chapter 1's dimensional analysis — every conversion here is a unit-cancellation problem wearing chemical clothing. Looking forward, it is the single most-reused method in the course: gas-law problems (Chapter 5) convert to moles before applying $PV=nRT$, solution concentrations (Chapter 12) are moles per liter, thermochemistry (Chapter 6) reports energy per mole, and equilibrium constants (Chapter 14) are built from molar concentrations. None of those chapters re-teach the mole; they assume it.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-51vq7dr8]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -475,7 +475,7 @@ The dependencies run backwards as much as forwards. This chapter cannot start wi
 | `assets/theoretical_vs_actual_yield.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated from the study guide's own worked-example data; released under this package's CC BY 4.0 license. |
 | `assets/limiting_reagent_bar.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated from the study guide's own worked-example data; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-458xonbp]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 3 (CC BY 4.0)

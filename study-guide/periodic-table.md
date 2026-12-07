@@ -14,7 +14,7 @@ title: Chapter 8: The Periodic Table
 - Describe the chemical behavior of each main group and classify oxides as basic, acidic, or amphoteric.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-4xky1ms3]}}
 
 Chapter 7 ended with a procedure for writing any atom's electron configuration. On its own that is bookkeeping. This chapter turns it into prediction.
 
@@ -487,7 +487,7 @@ This is the reaction that scrubs sulfur dioxide from power-station flue gas: $\c
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-2blzkv7r]}}
 
 ==This chapter turns the periodic table from a filing system into a predictive instrument. Two quantities — the effective nuclear charge an outer electron feels and the shell (n) it occupies — account for atomic radius, ionic radius, ionization energy, and electron affinity; and those four together account for the chemical behavior of every group.==
 
@@ -495,7 +495,7 @@ Backwards, none of it works without Chapter 7. An element's category, its valenc
 
 Forwards, these trends are the working vocabulary of the rest of the course. Chapter 9 builds bonding on electronegativity, which is ionization energy and electron affinity combined into one number, and explains ionic bonding as a low-IE metal meeting a high-EA nonmetal. Chapter 10's molecular polarity depends on electronegativity differences. Chapter 15's acid strength follows the same left-to-right logic that governs oxide acidity here. From this point on, "predict the trend" is an instruction you are expected to be able to follow without being told which trend.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-3sf4u6j7]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -508,7 +508,7 @@ Forwards, these trends are the working vocabulary of the rest of the course. Cha
 | `assets/sodium_water.png` | https://commons.wikimedia.org/wiki/File:Sodium_and_Water.png | CC BY-SA 3.0 | Tavoromann / Tony Mach, via Wikimedia Commons, CC BY-SA 3.0. |
 | `assets/oxide_character_period3.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-1p47y4se]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 8 (CC BY 4.0)

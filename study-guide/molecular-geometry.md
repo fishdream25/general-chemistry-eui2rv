@@ -14,7 +14,7 @@ title: Chapter 10: Molecular Geometry and Hybridization
 - Identify sigma and pi bonds and apply the multiple-bond hybridization rule.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-68usmh80]}}
 
 A Lewis structure says which atoms are joined and how many electrons sit where. It says nothing about *shape* — it is drawn flat, and many molecules are not.
 
@@ -401,7 +401,7 @@ Two $sp$ orbitals point in exactly opposite directions, which is why acetylene i
 ![A physical ball-and-stick model of acetylene](../assets/acetylene_model.jpg =520x)
 *Figure 10.8 — Acetylene's linear geometry (180° bond angle) is exactly what $sp$ hybridization predicts: two $sp$ orbitals point in opposite directions, while the two unhybridized $p$ orbitals on each carbon form the two $\pi$ bonds that, together with the $\sigma$ bond, make up the $\ce{C#C}$ triple bond.*
 
-## Synthesis
+## Synthesis{{attrs[#blk-5cgjhrlb]}}
 
 ==This chapter turns a flat drawing into a three-dimensional object with measurable consequences. VSEPR gives the shape from a domain count; shape and bond polarity together give molecular polarity; and valence bond theory with hybridization explains at the orbital level why those angles and not others.==
 
@@ -409,7 +409,7 @@ Backwards, the chain is unbroken. The Lewis structure comes from Chapter 9, the 
 
 Forwards, molecular polarity is the handoff. Chapter 11 explains why some substances are gases and others liquids at the same temperature, and a large part of the answer is whether molecules are polar and what shape they present to their neighbors. Water's bent shape — a fact established in this chapter from nothing but a domain count — is a key reason, through the polarity and hydrogen bonding it makes possible, that it is a liquid at room temperature while carbon dioxide, with polar bonds of its own, is a gas.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-55zx5ckd]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -422,7 +422,7 @@ Forwards, molecular polarity is the handoff. Chapter 11 explains why some substa
 | `assets/sigma_pi_bonds.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib, schematic; released under this package's CC BY 4.0 license. |
 | `assets/acetylene_model.jpg` | https://commons.wikimedia.org/wiki/File:Acetylene_8162.JPG | CC BY-SA 3.0 | Bin im Garten, via Wikimedia Commons, CC BY-SA 3.0. Resized from the original for web use. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-42stla6p]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 10 (CC BY 4.0)

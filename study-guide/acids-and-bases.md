@@ -15,7 +15,7 @@ title: Chapter 15: Acids and Bases
 - Calculate pH for strong acids/bases, weak acids/bases, polyprotic acids, and salt solutions.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-kt5q63an]}}
 
 Chapter 14 built the general equilibrium toolkit. This chapter applies that toolkit to the single most common equilibrium in this course: acid-base chemistry. ==Nothing in this chapter is a new kind of calculation — every weak acid/base pH problem is a Chapter 14 ICE table with the letters changed (strong acids and bases are simpler still: they dissociate completely).== What is new is the vocabulary, the memorized lists, and knowing which of four situations you are in.
 
@@ -650,11 +650,11 @@ $$\ce{pH} = -\log(1.05\times10^{-5}) = 4.98$$
 - Why is no ICE table needed to find the pH of 0.10 M $\ce{HCl}$, but one *is* needed for 0.10 M $\ce{CH3COOH}$?
 - If $K_b$ for a conjugate base is $1.0\times10^{-11}$, what is $K_a$ for its conjugate acid?
 
-## Synthesis
+## Synthesis{{attrs[#blk-1qldvzhh]}}
 
 ==This chapter is Chapter 14's equilibrium toolkit applied to one recurring cast of species: $\ce{H+}$, $\ce{OH-}$, and conjugate acid-base pairs.== Every pH calculation for weak, polyprotic, or salt solutions is the same ICE-table method from Chapter 14 (strong acids and bases dissociate completely, so their pH follows directly from stoichiometry), just with a new $K$ each time ($K_a$, $K_b$, or a hydrolysis constant related by $K_aK_b=K_w$). The same equilibrium toolkit reappears in Chapter 16 for buffers, titrations, and solubility equilibria, extended to situations where several species are present at once (with additions such as a neutralization step before the equilibrium step, and the solubility product $K_{sp}$).
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-4aezo4z0]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -667,7 +667,7 @@ $$\ce{pH} = -\log(1.05\times10^{-5}) = 4.98$$
 | `assets/ph_scale.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; approximate, commonly cited pH values for real substances (actual values vary with concentration/brand); released under this package's CC BY 4.0 license. |
 | `assets/red_cabbage_indicator.jpg` | https://commons.wikimedia.org/wiki/File:Extracto_de_col_morada,_indicador_ácido_base.jpg | CC BY-SA 4.0 | KennyMex, via Wikimedia Commons, CC BY-SA 4.0. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-32txckie]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 15 (CC BY 4.0)

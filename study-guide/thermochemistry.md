@@ -15,7 +15,7 @@ title: Chapter 6: Thermochemistry
 - Apply Hess's Law and calculate reaction enthalpies from standard enthalpies of formation.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-1hdjysr1]}}
 
 Every chemical reaction moves energy as well as matter. Chapter 3 answered *how much* substance; this chapter answers *how much energy*, and it turns out the two questions have the same shape — ==energy is conserved just as atoms are, so tracking it is another bookkeeping problem, run through the mole exactly as stoichiometry was.==
 
@@ -546,7 +546,7 @@ Note also what happens if you use $\ce{H2O(g)}$ instead of $\ce{H2O(l)}$: the an
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-1ploc3us]}}
 
 ==This chapter tracks energy through a reaction at four increasing levels of usefulness: the first law is a universal accounting rule; enthalpy specializes it to constant pressure, where the heat you can measure is the quantity you want; calorimetry measures it; and Hess's Law with tabulated formation enthalpies calculates it without any new measurement.==
 
@@ -554,7 +554,7 @@ Backwards, everything here depends on Chapter 3 — every enthalpy calculation i
 
 Forwards, the state-function idea introduced here is the one that lasts. Chapter 17 applies exactly the same Hess's-Law bookkeeping to entropy and free energy, and answers the question this chapter deliberately leaves open: enthalpy tells you whether a reaction releases energy, but *not* whether it will actually happen. Some endothermic reactions are spontaneous, and explaining that requires a second quantity.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-69gqam3o]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -568,7 +568,7 @@ Forwards, the state-function idea introduced here is the one that lasts. Chapter
 | `assets/formation_enthalpy_reference.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; released under this package's CC BY 4.0 license. |
 | `assets/hess_law_cycle.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib using the study guide's own worked-example data; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-250t36k9]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 6 (CC BY 4.0)

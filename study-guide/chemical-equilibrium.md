@@ -15,7 +15,7 @@ title: Chapter 14: Chemical Equilibrium
 - Apply Le Chatelier's principle to predict how a system at equilibrium responds to a change in concentration, pressure/volume, or temperature.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-3m0uo5q0]}}
 
 Chapter 13 asked how fast a reaction goes. This chapter asks: how far does it go before it stops changing — and what determines that stopping point? ==Strictly, in a closed system no reaction runs fully to completion; every one reaches an equilibrium point where net change stops, which may lie far toward products, far toward reactants, or somewhere in between, with reactants and products both still present (sometimes in only tiny amounts).== That stopping point is not an accident and not a failure — it is a number you can predict, and this chapter is about predicting it.
 
@@ -681,11 +681,11 @@ For $\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$, $\Delta H^\circ = -198$ kJ/mol. State th
 - For $\ce{H2(g) + I2(g) <=> 2HI(g)}$, would compressing the container shift the equilibrium in either direction? Why?
 - A student says "the catalyst increased the yield of product." Is this consistent with everything in this section? What did the catalyst actually change?
 
-## Synthesis
+## Synthesis{{attrs[#blk-stpwlmiv]}}
 
 ==This chapter's core move is recognizing that "equilibrium" is a single idea — forward rate equals reverse rate — expressed through four different tools: K's expression (Section 14.2), Q's comparison to K (Section 14.3), the ICE table's algebra (Section 14.4), and Le Chatelier's qualitative predictions (Section 14.5).== Every one of those tools reappears, unchanged in structure, throughout the rest of the course: $K_a$ and $K_b$ (Chapter 15) are just this chapter's $K$ applied to acid/base proton transfer; $K_{sp}$ and buffer/titration calculations (Chapter 16) reuse the exact same ICE-table method; and $\Delta G^\circ=-RT\ln K$ (Chapter 17) and $E^\circ$ related to $K$ (Chapter 18) both connect this chapter's equilibrium constant to thermodynamics and electrochemistry.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-50jkjd8h]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -698,7 +698,7 @@ For $\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$, $\Delta H^\circ = -198$ kJ/mol. State th
 | `assets/ammonia_plant.jpg` | https://commons.wikimedia.org/wiki/File:ThyssenKrupp_Ammonia_&_Urea_Plant.jpg | CC BY SA-4.0 | DeltaSquad833, via Wikimedia Commons, CC BY-SA 4.0. Resized from the original for web use. |
 | `assets/no2_n2o4_equilibrium.jpg` | https://commons.wikimedia.org/wiki/File:NO2_N2O4_evenwicht.jpg | CC BY SA-4.0 | Gedep, via Wikimedia Commons, CC BY-SA 4.0. Resized from the original for web use. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-2db6wrnh]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 14 (CC BY 4.0)

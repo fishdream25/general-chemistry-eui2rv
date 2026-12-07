@@ -14,7 +14,7 @@ title: Chapter 1: Introduction to Chemistry
 - Solve unit-conversion problems using dimensional analysis.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-mwjm7xbx]}}
 
 This chapter builds no chemistry yet — it builds the *toolkit* every later chapter will assume you already have. Nothing here is difficult in isolation. ==What makes it matter is that all of it gets used, silently and constantly, from Chapter 3 onward.==
 
@@ -71,12 +71,12 @@ If a sample *is* a pure substance, the second question splits it further:
 
 :::: tabs
 ::: tab Problem
-Classify each as a pure substance or a mixture, and if a mixture, homogeneous or heterogeneous: (a) diamond; (b) milk; \(c) air; (d) Italian salad dressing (oil and vinegar, unshaken).
+Classify each as a pure substance or a mixture, and if a mixture, homogeneous or heterogeneous: (a) diamond; (b) milk; (c) air; (d) Italian salad dressing (oil and vinegar, unshaken).
 :::
 ::: tab Solution
 (a) Diamond is a pure substance (element: carbon).
 (b) Milk is a homogeneous mixture — it looks uniform to the eye, though it is technically a colloid.
-\(c) Air is a homogeneous mixture of gases (mostly $\ce{N2}$ and $\ce{O2}$).
+(c) Air is a homogeneous mixture of gases (mostly $\ce{N2}$ and $\ce{O2}$).
 (d) Unshaken salad dressing is a heterogeneous mixture — the oil and vinegar layers are visibly distinct.
 :::
 ::::
@@ -116,12 +116,12 @@ How do you tell a chemical change actually happened? Look for **evidence that a 
 
 :::: tabs
 ::: tab Problem
-For each item, state whether the change described is physical or chemical, or whether the property described is extensive or intensive: (a) a 50 g and a 5 g sample of copper have different masses; (b) a silver spoon left in air slowly tarnishes; \(c) both samples of copper have the same density, 8.96 $\text{g}/\text{cm}^{3}$.
+For each item, state whether the change described is physical or chemical, or whether the property described is extensive or intensive: (a) a 50 g and a 5 g sample of copper have different masses; (b) a silver spoon left in air slowly tarnishes; (c) both samples of copper have the same density, 8.96 $\text{g}/\text{cm}^{3}$.
 :::
 ::: tab Solution
 (a) Mass is an **extensive** property — it scales with the amount of copper present; this is not a change, just a comparison of two samples.
 (b) Tarnishing is a **chemical change** — silver reacts with sulfur compounds in air to form a new substance, silver sulfide, on the surface.
-\(c) Density is an **intensive** property — it stays the same (8.96 $\text{g}/\text{cm}^{3}$) regardless of how much copper you have, which is exactly why it can help identify a substance.
+(c) Density is an **intensive** property — it stays the same (8.96 $\text{g}/\text{cm}^{3}$) regardless of how much copper you have, which is exactly why it can help identify a substance.
 :::
 ::::
 
@@ -335,10 +335,10 @@ Note the last step: $12\times10^3$ is a correct value but not proper scientific 
 
 :::: tabs
 ::: tab Problem
-How many significant figures are in each: (a) 358 m; (b) 35.1 g; \(c) 0.932 kg; (d) 0.0068 m; (e) $9.320\times10^{23}$ molecules; (f) 3400 mL?
+How many significant figures are in each: (a) 358 m; (b) 35.1 g; (c) 0.932 kg; (d) 0.0068 m; (e) $9.320\times10^{23}$ molecules; (f) 3400 mL?
 :::
 ::: tab Solution
-(a) 3 (all nonzero digits). (b) 3. \(c) 3 (the leading zero doesn't count). (d) 2 (leading zeros don't count; 6 and 8 do). (e) 4 (all digits before ×$10^{n}$ count, including the trailing zero after a decimal). (f) Ambiguous — 2, 3, or 4, depending on which trailing zeros were measured; write $3.400\times10^3$ mL to state 4 sig figs unambiguously, or $3.4\times10^3$ mL for 2.
+(a) 3 (all nonzero digits). (b) 3. (c) 3 (the leading zero doesn't count). (d) 2 (leading zeros don't count; 6 and 8 do). (e) 4 (all digits before ×$10^{n}$ count, including the trailing zero after a decimal). (f) Ambiguous — 2, 3, or 4, depending on which trailing zeros were measured; write $3.400\times10^3$ mL to state 4 sig figs unambiguously, or $3.4\times10^3$ mL for 2.
 :::
 ::::
 
@@ -355,14 +355,14 @@ Counting them is the easy half. The harder half is knowing how many survive an a
 
 :::: tabs
 ::: tab Problem
-Give each result with the correct number of significant figures: (a) $3245+1.649$; (b) $54.3-3.32$; \(c) $3.14\times2.5$; (d) $0.0029\div92.1$; (e) $6.02\times10^{-4}-1.1\times10^{-5}$.
+Give each result with the correct number of significant figures: (a) $3245+1.649$; (b) $54.3-3.32$; (c) $3.14\times2.5$; (d) $0.0029\div92.1$; (e) $6.02\times10^{-4}-1.1\times10^{-5}$.
 :::
 ::: tab Solution
 Decide **which rule applies** before you round — that is the whole skill.
 
 (a) Addition → decimal places. $3245+1.649=3246.649$; 3245 has 0 decimal places, so round to **3247**.
 (b) Subtraction → decimal places. $54.3-3.32=50.98$; 54.3 has 1 decimal place, so round to **51.0**. (Keep the trailing zero — it states that the tenths place is known.)
-\(c) Multiplication → significant figures. $3.14\times2.5=7.85$; 2.5 has only 2 sig figs, so round to **7.9**. (An exact half rounds *up* — the convention used throughout this course, and the same one that takes 2.45 to 2.5 in the next problem.)
+(c) Multiplication → significant figures. $3.14\times2.5=7.85$; 2.5 has only 2 sig figs, so round to **7.9**. (An exact half rounds *up* — the convention used throughout this course, and the same one that takes 2.45 to 2.5 in the next problem.)
 (d) Division → significant figures. $0.0029\div92.1=0.00003148\ldots$; 0.0029 has 2 sig figs, so **0.000031**, i.e. $3.1\times10^{-5}$.
 (e) Subtraction in scientific notation → match exponents first, then use decimal places:
 $$6.02\times10^{-4}-0.11\times10^{-4}=5.91\times10^{-4}$$
@@ -492,13 +492,13 @@ A check on the answer: antifreeze should be a little denser than water (1.00 g/m
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-69ls6wg9]}}
 
 ==This chapter builds no chemical reactions, but it builds the toolkit every later chapter assumes: matter classification gives the vocabulary, measurement gives the quantities, significant figures give the honesty about precision, and dimensional analysis gives the method for converting between them.== A student who leaves Chapter 1 fluent in unit conversion and significant-figure reporting will find the *arithmetic* of every later chapter (molar mass in Ch. 3, gas laws in Ch. 5, concentration units in Ch. 12) far less of an obstacle than the underlying chemistry itself.
 
 If you take only one habit from this chapter, make it the unit check: **carry units through every calculation and confirm they cancel to what you wanted.** It catches more errors, more cheaply, than any other single practice in chemistry.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-24vev4zp]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -511,7 +511,7 @@ If you take only one habit from this chapter, make it the unit check: **carry un
 | `assets/graduated_cylinder_meniscus.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated; released under this package's CC BY 4.0 license. |
 | `assets/dimensional_analysis_cancel.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-69pholq8]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 1 (CC BY 4.0)

@@ -14,7 +14,7 @@ title: Chapter 2: Atoms, Molecules, and Ions
 - Name ionic compounds, molecular compounds, acids, bases, and hydrates.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-1wmswe2r]}}
 
 Chapter 1 sorted matter from the outside — you could tell a compound from a mixture by what you could do to it in a lab. This chapter goes inside. It asks what an atom is actually made of, how those parts explain the periodic table, how atoms join into molecules and ions, and finally how chemists name the results. ==The last step matters more than it looks: from Chapter 3 onward, every equation you write starts with a correct formula, and you get the formula from the name.==
 
@@ -605,13 +605,13 @@ Note that the Greek prefix here counts water molecules, not atoms of an element.
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-4u1c20x5]}}
 
 ==This chapter moves from the atom (protons, neutrons, electrons; atomic and mass number) to the periodic table's organization, to how atoms combine into molecules and ions, and finally to the mechanical skill of naming what forms.== The links run in both directions: the periodic table is what makes ion charges predictable, predictable charges are what make ionic formulas derivable rather than memorized, and correct formulas are what naming operates on.
 
 Every piece is reused almost immediately. Chapter 3 needs correct formulas to calculate molar mass and balance equations. Chapter 4 needs compound names and formulas to read and write reaction equations, and it needs the polyatomic ions from §2.3 constantly. The group-to-charge pattern in §2.2 is explained properly in Chapters 7 and 8, once electron configuration is available. The $^{A}_{Z}\ce{X}$ notation and the alpha/beta/gamma vocabulary established here reappear unchanged in Chapter 19's nuclear equations.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-2swvnw80]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -626,7 +626,7 @@ Every piece is reused almost immediately. Chapter 3 needs correct formulas to ca
 | `assets/ionic_formula_charge_balance.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated; released under this package's CC BY 4.0 license. |
 | `assets/naming_decision_tree.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-1qgwbvnw]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 2 (CC BY 4.0)

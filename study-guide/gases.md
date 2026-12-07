@@ -16,7 +16,7 @@ title: Chapter 5: Gases
 - Explain when and why real gases deviate from ideal behavior. Saved-  Leave-quickly check (review A3e).Autosave wait check (review A3d).to-course check (review A3).
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-4kkpzf8u]}}
 
 Gases are the easiest state of matter to describe quantitatively, and that is not an accident. ==A gas is mostly empty space, so its particles barely interact — which means one equation, $PV=nRT$, describes *every* gas to a good approximation under ordinary conditions, regardless of what it is made of.== Nothing else in chemistry is that forgiving. Liquids and solids each need their own treatment; all gases share one.
 
@@ -578,13 +578,13 @@ Water molecules are polar and hydrogen-bond strongly to one another (Chapter 11)
 ::::
 
 
-## Synthesis
+## Synthesis{{attrs[#blk-1syngu4z]}}
 
 ==This chapter builds one equation, $PV=nRT$, three ways over: assembled from three experimental laws in §5.2, explained from molecular motion in §5.4, and then bounded in §5.5 by identifying exactly where its assumptions fail.== That progression — empirical law, then mechanism, then limits — is the shape of most of what follows in this course.
 
 Backwards, the chapter rests entirely on Chapter 3: every gas-stoichiometry problem is the mole road map with one extra step. Forwards, the kinetic picture developed in §5.4 is reused immediately. Chapter 6 defines pressure–volume work as that done by a gas expanding against an external pressure. Chapter 11 takes the intermolecular attractions that §5.5 treats as a nuisance and makes them the entire subject, explaining why substances condense at all. Chapter 13 uses molecular speeds and collision frequencies to explain reaction rates. And the ideal gas equation itself reappears whenever a gas is a reactant or a product, from equilibrium constants in Chapter 14 to electrochemical cells in Chapter 18.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-50wl4j4p]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -598,7 +598,7 @@ Backwards, the chapter rests entirely on Chapter 3: every gas-stoichiometry prob
 | `assets/grahams_law_effusion.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib using real molar masses; released under this package's CC BY 4.0 license. |
 | `assets/real_gas_deviation.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib, schematic; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-2q1zrskb]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 5 (CC BY 4.0)

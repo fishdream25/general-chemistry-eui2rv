@@ -15,7 +15,7 @@ title: Chapter 11: Intermolecular Forces, Liquids, and Solids
 - Describe phase changes in terms of energy, apply the Clausius–Clapeyron equation, and interpret a phase diagram.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-7tyl8e3n]}}
 
 Chapter 10 established which molecules are polar. This chapter asks: once you know that, what *physical* consequences follow? The answer runs in one direction — from force type, to bulk liquid behavior and solid structure, to the energetics of moving between phases. ==Chapter 10 told you what a molecule *is*; this chapter tells you what a beaker full of them *does*.==
 
@@ -622,11 +622,11 @@ The rule generalizes: **a substance sublimes at 1 atm precisely when its triple-
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-29xgc8qs]}}
 
 ==Every idea in this chapter is downstream of one fact: which attractive force (an intermolecular force, or in ionic, metallic, and covalent-network solids, chemical bonding) acts between a substance's particles.== That single fact sets the strength of attraction, and the strength of attraction sets everything measurable that follows — how strongly a liquid resists spreading out (surface tension) or flowing (viscosity), how a solid is classified and how hard and high-melting it is, and how much energy is required to loosen the particles into a liquid or pry them apart into a gas (heats of fusion, vaporization, and sublimation, and the shape of the phase diagram itself). Water's unusual behavior throughout this chapter — its high boiling point, its high specific heat, its expansion on freezing, its negative-sloped solid-liquid phase boundary — is not four unrelated facts but one fact (extensive hydrogen bonding) appearing four times.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-3v14ax5t]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -639,7 +639,7 @@ The rule generalizes: **a substance sublimes at 1 atm precisely when its triple-
 | `assets/vapor_pressure_diethyl_ether.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated from the Clausius–Clapeyron equation and this study guide's own worked-example data; released under this package's CC BY 4.0 license. |
 | `assets/water_phase_diagram.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated; boundary curves schematic, key points from verified real data; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-2dk2jt01]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 11 (CC BY 4.0)

@@ -15,7 +15,7 @@ title: Chapter 9: Chemical Bonding — The Covalent Bond
 - Calculate reaction enthalpy from bond enthalpies.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-4irb0nz3]}}
 
 Chapter 8 ended with two numbers that describe how an atom treats electrons: ionization energy, how hard it holds its own, and electron affinity, how eagerly it takes another. ==Bonding is what happens when two atoms, each with its own answers to those questions, meet — and combining both into a single number, electronegativity, predicts what kind of bond forms.==
 
@@ -488,7 +488,7 @@ Compare with Chapter 6, where formation enthalpies gave −802.5 kJ for this rea
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-2j0uoj53]}}
 
 ==This chapter answers one question — what happens when two atoms meet — with one number. The difference in electronegativity, which reflects ionization energy and electron affinity combined, decides whether electrons are transferred or shared; and everything else follows: Lewis structures for the shared case, formal charge and resonance to choose among the drawings, the three exceptions where the octet rule breaks, and bond enthalpy to price the result.==
 
@@ -496,7 +496,7 @@ Backwards, none of it stands alone. Valence electrons and the group-number rule 
 
 Forwards, the Lewis structure is the handoff. Chapter 10 reads molecular geometry directly off a correct Lewis structure — count the electron groups around the central atom, and how many are lone pairs, and the shape follows — so a wrong structure there produces a wrong shape, a wrong polarity, and a wrong prediction about the substance's physical behavior. Chapter 11 then uses that polarity to explain why some substances are gases and others liquids at the same temperature. From here on, "draw the Lewis structure first" is the standing instruction.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-5mq6s99p]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -510,7 +510,7 @@ Forwards, the Lewis structure is the handoff. Chapter 10 reads molecular geometr
 | `assets/octet_exceptions.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; released under this package's CC BY 4.0 license. |
 | `assets/bond_enthalpy_cycle.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-2z3vi80y]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 9 (CC BY 4.0)

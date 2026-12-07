@@ -75,7 +75,7 @@ graph TD
 
 <!-- slide -->
 ## SI base units and prefixes
-| Quantity | Unit | Symbol |
+| Base Quantity | Name of Unit | Symbol |
 |---|---|---|
 | Length | meter | m |
 | Mass | kilogram | kg |
@@ -89,7 +89,8 @@ graph TD
 
 <!-- slide -->
 ## Mass, volume, density
-$$d=\frac{m}{V} \qquad 1\,\text{mL}=1\,\text{cm}^3 \qquad 1\,\text{L}=1000\,\text{mL}$$
+$$d=\frac{m}{V}$$
+$$1\,\text{mL} = 1\,\text{cm}^3 = 1\times10^{-6}\,\text{m}^3 \qquad 1\,\text{L} = 1\,\text{dm}^3 = 1000\,\text{mL} = 1\times10^{-3}\,\text{m}^3$$
 ![Electronic analytical balance](../assets/electronic_balance.jpg =420x)
 Reads to 4 decimal places — every displayed digit (except leading zeros) is significant
 
@@ -101,12 +102,13 @@ A mechanical balance **compares** the sample against known masses; an electronic
 <!-- slide step -->
 ## Worked example — density
 Gold: mass 45.3 g, volume 2.35 $\text{cm}^{3}$
-- $d=45.3/2.35\ \text{g}/\text{cm}^{3}${{attrs[.fragment]}}
+- $d=\frac{m}{V}=\frac{45.3\,\text{g}}{2.35\,\text{cm}^3}${{attrs[.fragment]}}
 - **= 19.3 $\text{g}/\text{cm}^{3}$** (matches gold's known density){{attrs[.fragment]}}
 
 <!-- slide -->
 ## Three temperature scales
-$$^\circ\text{F}=\frac{9}{5}(^\circ\text{C})+32 \qquad \text{K}=\,^\circ\text{C}+273.15$$
+$$?\,^\circ\text{F} = \frac{9\,^\circ\text{F}}{5\,^\circ\text{C}}\times(^\circ\text{C})+32\,^\circ\text{F}$$
+$$?\,\text{K}=(^\circ\text{C}+273.15\,^\circ\text{C})\frac{1\,\text{K}}{1\,^\circ\text{C}}$$
 Anchor points: water freezes at 0 °C/32 °F/273.15 K
 
 <!-- slide step -->
@@ -120,7 +122,8 @@ Anchor points: water freezes at 0 °C/32 °F/273.15 K
 
 <!-- slide -->
 ## Scientific notation
-$$N\times10^n,\quad 1\le N<10$$
+$$N\times10^n$$
+where $1 \le N < 10$
 $$568.762=5.68762\times10^2 \qquad 0.00000772=7.72\times10^{-6}$$
 
 <!-- slide -->

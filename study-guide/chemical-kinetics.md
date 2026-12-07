@@ -15,7 +15,7 @@ title: Chapter 13: Chemical Kinetics
 - Explain how a catalyst increases rate and distinguish heterogeneous, homogeneous, and enzyme catalysis.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-ayabxivq]}}
 
 Every prior chapter asked "how much" or "in what state." This chapter asks a new question — how *fast* — and then asks *why* that speed is what it is. ==Thermodynamics tells you whether a reaction *can* happen; kinetics tells you whether it happens in a second, a year, or never on any human timescale.== Diamond turning into graphite is a downhill reaction that has been running for a billion years and is nowhere near finished — that gap is what this chapter measures.
 
@@ -737,11 +737,11 @@ Apart from enzymes (protein catalysts acting at an active site), the test is a s
 - Does a catalyst change the value of $\Delta H$ for a reaction? Does it change $E_a$? Explain the difference.
 - Why is an enzyme's specificity (binding only one substrate shape) a direct consequence of the lock-and-key idea?
 
-## Synthesis
+## Synthesis{{attrs[#blk-84sovi7l]}}
 
 ==This chapter builds a single chain of reasoning: rate laws are measured, not assumed; integrated rate laws turn that measured law into a prediction of concentration over time; the Arrhenius equation explains why the rate constant itself depends on temperature; and reaction mechanisms explain, at the molecular level, why a particular rate law was observed in the first place.== Catalysis is the payoff — once you understand that a reaction's speed is governed by its activation-energy barrier, lowering that barrier (without touching the reactants or products) is exactly how a catalyst works. This chapter's first-order kinetics and half-life formula will reappear essentially unchanged in Chapter 19 for radioactive decay, and its forward/reverse rate-constant framing is the direct bridge to Chapter 14's equilibrium constant, $K = k_f/k_r$ for an elementary reaction.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-5hwz0phb]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -754,7 +754,7 @@ Apart from enzymes (protein catalysts acting at an active site), the test is a s
 | `assets/catalytic_converter.jpg` | https://commons.wikimedia.org/wiki/File:Catalytic_Converter_Interior.jpg | CC0 | Cyrogigabyte, via Wikimedia Commons, CC0. Resized from the original for web use. |
 | `assets/enzyme_lock_and_key.svg` | https://commons.wikimedia.org/wiki/File:Lock_and_key_enzyme_mechanism.svg | CC BY 4.0 | domdomegg, via Wikimedia Commons, CC BY 4.0. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-4h5y3oj8]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 13 (CC BY 4.0)

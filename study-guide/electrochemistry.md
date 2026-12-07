@@ -15,7 +15,7 @@ title: Chapter 18: Redox Reactions and Electrochemistry
 - Explain corrosion, electrolysis, and batteries as applications of this framework.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-30wnoe6f]}}
 
 This chapter is the course's synthesis chapter: it takes redox reactions (Chapter 4), the equilibrium constant (Chapter 14), and free energy (Chapter 17) and unites them through electron transfer. ==A voltmeter reading of the cell potential $E$ is a direct measure of $\Delta G$ (via $\Delta G = -nFE$) — the only place in this course where a free-energy change can be read off an instrument dial.==
 
@@ -624,11 +624,11 @@ Figure 18.7 shows the packaging; the chemistry inside is §18.2's.
 - Is corrosion more like a galvanic cell or an electrolytic cell? Why?
 - A student says a reaction with negative $E^\circ_\text{cell}$ simply never happens. What's the more precise statement?
 
-## Synthesis
+## Synthesis{{attrs[#blk-k9kht25p]}}
 
 ==This chapter's central insight is that $\Delta G^\circ$, $K$, and $E^\circ$ are three equivalent descriptions of the same reaction's spontaneity under standard conditions — Chapter 17's free energy, Chapter 14's equilibrium constant, and this chapter's cell potential, all connected by $\Delta G^\circ=-nFE^\circ=-RT\ln K$.== Everything else in the chapter — half-reaction balancing, cell diagrams, the Nernst equation, corrosion, electrolysis, and batteries — is either the mechanics of measuring $E^\circ$ or a practical consequence of this one synthesizing relationship.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-2rkh3vvv]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -640,7 +640,7 @@ Figure 18.7 shows the packaging; the chemistry inside is §18.2's.
 | `assets/galvanic_vs_electrolytic.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; released under this package's CC BY 4.0 license. |
 | `assets/batteries.jpg` | https://commons.wikimedia.org/wiki/File:AA_Batteries_(51825378856).jpg | CC BY 2.0 | ajay_suresh, via Wikimedia Commons, CC BY 2.0. Resized from the original for web use. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-1owqgfod]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 18 (CC BY 4.0)

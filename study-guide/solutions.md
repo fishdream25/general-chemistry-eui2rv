@@ -13,7 +13,7 @@ title: Chapter 12: Physical Properties of Solutions
 - State Raoult's law and calculate vapor-pressure lowering, boiling-point elevation, freezing-point depression, and osmotic pressure — including for electrolyte solutions via the van't Hoff factor.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-3hx7jmu4]}}
 
 Chapter 11 explained which intermolecular forces exist between particles. This chapter asks a direct follow-up question: when two different substances are mixed, do those forces let them form one homogeneous solution — and if so, what can be predicted about it? ==Almost nothing in a chemistry lab, or in a living cell, is a pure substance — nearly everything is a mixture, and very often a solution, so the properties of solutions are the properties you will actually measure.==
 
@@ -638,11 +638,11 @@ Note also that $\ce{SO4^2-}$ stays intact — it is a polyatomic ion, not five s
 - Two solutions have the same molality: one is glucose (nonelectrolyte), the other is $\ce{MgCl2}$. Which has the higher boiling point, and by roughly what factor is its boiling-point elevation larger?
 - Why does osmotic pressure use molarity while boiling-point elevation and freezing-point depression use molality? (Hint: revisit the table in Section 12.2.)
 
-## Synthesis
+## Synthesis{{attrs[#blk-38kp4kx3]}}
 
 ==Every colligative property in this chapter answers the same underlying question — how many solute particles are present — using a different observable consequence (vapor pressure, boiling point, freezing point, or osmotic pressure) to reveal that count.== None of them care what the particles chemically are, only how many there are, which is exactly why the van't Hoff factor — a simple particle-counting correction — is the only change needed to extend every formula from nonelectrolytes to electrolytes. That same thread runs backward through the whole chapter too: "like dissolves like" is intermolecular forces (Chapter 11) deciding whether a solution can form at all, and concentration units are simply the bookkeeping needed to say precisely how much solute is present once it has.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-4bg0hfu0]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -655,7 +655,7 @@ Note also that $\ce{SO4^2-}$ stays intact — it is a polyatomic ion, not five s
 | `assets/rock_salt_deicing.jpg` | https://www.flickr.com/photos/47445767@N05/37382600501 | CC BY 2.0 | James St. John, via Flickr (Openverse), CC BY 2.0. Resized from the original for web use. |
 | `assets/osmosis_semipermeable.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-27edjm94]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 12 (CC BY 4.0)

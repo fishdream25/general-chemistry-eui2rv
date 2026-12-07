@@ -15,7 +15,7 @@ title: Chapter 4: Reactions in Aqueous Solution
 - Calculate molarity, apply the dilution equation, and carry out solution stoichiometry.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-49gg7vrs]}}
 
 Almost all the chemistry you meet — in a living cell, in a river, in a beaker — happens in water. This chapter is about what changes when a reaction takes place in solution rather than between dry solids.
 
@@ -655,13 +655,13 @@ Assuming a 1:1 ratio would have given 0.189 M — exactly twice the right answer
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-9n23xgxh]}}
 
 ==This chapter sorts aqueous reactions into three main families — precipitation, acid-base, and redox — each governed by its own predictive rule: solubility rules, the strong-acid list, and oxidation-number bookkeeping. Molarity and dilution then supply the quantitative language shared by all three.==
 
 The dependencies run in both directions. Everything here rests on Chapter 2 (you cannot apply a solubility rule without recognizing the ions, or write a formula without naming) and Chapter 3 (every solution-stoichiometry problem is the mole road map with molarity in place of molar mass). Looking forward, the strong/weak electrolyte distinction from §4.1 is the foundation of Chapters 15 and 16; oxidation numbers return in Chapter 18 as the basis of electrochemistry; titration is the working method of Chapter 16; and molarity is assumed without comment from Chapter 12 onward.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-1dx2t9za]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -675,7 +675,7 @@ The dependencies run in both directions. Everything here rests on Chapter 2 (you
 | `assets/dilution_same_moles.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated from the study guide's own worked-example data; released under this package's CC BY 4.0 license. |
 | `assets/titration_setup.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated, schematic; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-kidg7k2w]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 4 (CC BY 4.0)

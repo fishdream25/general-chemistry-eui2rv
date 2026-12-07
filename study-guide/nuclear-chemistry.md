@@ -14,7 +14,7 @@ title: Chapter 19: Nuclear Chemistry
 - Explain nuclear fission, nuclear fusion, chain reactions, and critical mass.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-6cxxsi8s]}}
 
 Every prior chapter changed how electrons are arranged. This final chapter changes the site of chemistry itself — to the nucleus — while reusing two tools you already have: Chapter 2's atomic notation and Chapter 13's first-order kinetics. ==Nuclear energies are about a million times larger than chemical ones, and they can be measured by a single number: the mass that goes missing when a nucleus forms.==
 
@@ -544,11 +544,11 @@ The right order of magnitude for a fission event, and the basis of every reactor
 - Why does a star's fusion stop at iron rather than continuing to heavier elements?
 - Why is critical mass described as a *condition* rather than a fixed universal number?
 
-## Synthesis
+## Synthesis{{attrs[#blk-3dojlesr]}}
 
 ==This closing chapter shows that nuclear stability — quantified by binding energy per nucleon — is the single idea explaining radioactive decay and both fission and fusion (while nuclear equations are balanced by conserving mass number and atomic number).== Decay happens because unstable nuclei move toward more stable configurations; fission and fusion both release energy for the identical reason (climbing toward the Fe-56 peak from opposite directions). And the chapter's kinetics — half-life, radiocarbon dating — needed no new mathematics at all: Chapter 13's first-order rate law, unchanged, closes out the course exactly as it began six chapters ago.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-4zdmj9qe]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -560,7 +560,7 @@ The right order of magnitude for a fission event, and the basis of every reactor
 | `assets/the_sun.jpg` | https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA's_Solar_Dynamics_Observatory_-_20100819.jpg | Public domain | NASA/SDO (AIA), via Wikimedia Commons (public domain, U.S. government work). Resized from the original for web use. |
 | `assets/binding_energy_curve.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib using real binding-energy-per-nucleon values, two of which (F-19, Fe-56) match the study guide's own worked examples; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-5mbod24h]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 19 (CC BY 4.0)

@@ -14,7 +14,7 @@ title: Chapter 16: Acid-Base Equilibria and Solubility Equilibria
 - Define complex ion and formation constant ($K_f$).
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-1hl4iced]}}
 
 This chapter introduces no new calculation method — it applies Chapter 14's K/Q/ICE-table framework and Chapter 15's $K_a/K_b$ toolkit to four increasingly practical situations. ==The four sections share one framework, not one mixture: buffers and titrations deal with a weak acid (or base) and its conjugate, while solubility ($K_{sp}$) and complex-ion ($K_f$) equilibria apply the same K/Q/ICE reasoning to dissolution and complex formation.==
 
@@ -595,11 +595,11 @@ $$\ce{Al(OH)3(s) + 3H+(aq) -> Al^3+(aq) + 3H2O(l)} \qquad \ce{Al(OH)3(s) + OH-(a
 - Why does a larger $K_f$ mean the complex ion is more stable, using the same reasoning as "larger $K$ means more product-favored" from Chapter 14?
 - In $\ce{Al(OH)3 + OH- <=> Al(OH)4-}$, which species is the Lewis acid and which is the Lewis base (Chapter 15)?
 
-## Synthesis
+## Synthesis{{attrs[#blk-zait50dt]}}
 
 ==This chapter's entire content is Chapter 14's K/Q/ICE-table framework and Chapter 15's $K_a/K_b$ toolkit, applied to buffers, titrations, dissolution, and complexation (combined, for buffers and titrations, with a neutralization-stoichiometry step before the equilibrium step) — no new calculation method is introduced anywhere in this chapter.== The Henderson-Hasselbalch equation is simply an algebraic shortcut for the same $K_a$ expression; $K_{sp}$ and $K_f$ are simply $K_c$ under new names for new contexts. If you can set up an ICE table and compare $Q$ to $K$, you already have every tool this chapter uses — the only new work is recognizing *which* species and *which* constant apply in each new situation.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-69ccz8qx]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -611,7 +611,7 @@ $$\ce{Al(OH)3(s) + 3H+(aq) -> Al^3+(aq) + 3H2O(l)} \qquad \ce{Al(OH)3(s) + OH-(a
 | `assets/common_ion_effect.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib from exact equilibrium calculations; released under this package's CC BY 4.0 license. |
 | `assets/complex_ion_formation.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; schematic illustration, not a literal Lewis structure; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-gy9vi2yv]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 16 (CC BY 4.0)

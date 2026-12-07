@@ -13,7 +13,7 @@ title: Chapter 17: Entropy, Free Energy, and Equilibrium
 - Define Gibbs free energy, calculate $\Delta G^\circ_\text{rxn}$, find phase-transition/reaction-onset temperatures, and relate $\Delta G^\circ$ to K.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-3gnhkgwa]}}
 
 Chapter 6 tracked energy as heat ($\Delta H$). This chapter asks a deeper question: not how much heat a reaction releases, but *why* it happens at all — and the answer reconnects directly to Chapter 14's equilibrium constant. ==Every reaction in this course has had a $K$; this chapter finally explains where that number comes from.==
 
@@ -588,11 +588,11 @@ This is exactly the case flagged after the ammonia example: $\Delta G^\circ$ is 
 - If a reaction has $\Delta G^\circ<0$, must $K>1$ or $K<1$? Why?
 - Two reactions have the same $\Delta H^\circ$ but different $\Delta S^\circ$. Could one be spontaneous at room temperature while the other isn't? Explain using $\Delta G=\Delta H-T\Delta S$.
 
-## Synthesis
+## Synthesis{{attrs[#blk-sx29fayk]}}
 
 ==This chapter answers "why do reactions happen" by combining two ideas: enthalpy (Chapter 6) and entropy, weighted by temperature, into a single number — the Gibbs free energy change, $\Delta G$ — whose sign alone determines spontaneity at constant temperature and pressure.== Its biggest payoff is $\Delta G^\circ=-RT\ln K$, which explains, in energetic terms, why equilibrium constants (Chapter 14) have the values they do — a strongly negative $\Delta G^\circ$ is exactly why some reactions have enormous $K$ values. This same $\Delta G^\circ$ reappears in Chapter 18 as $\Delta G^\circ=-nFE^\circ$, connecting thermodynamics directly to electrochemistry.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-1fgyzdi2]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -604,7 +604,7 @@ This is exactly the case flagged after the ammonia example: $\Delta G^\circ$ is 
 | `assets/ice_melting.jpg` | https://commons.wikimedia.org/wiki/File:Melting_-_Flickr_-_Trinity.jpg | CC BY-SA 2.0 | Rebecca Partington from Seattle, Washington, USA, via Wikimedia Commons, CC BY-SA 2.0. |
 | `assets/free_energy_vs_reaction_progress.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; schematic illustration of the G-vs-progress relationship, not a specific reaction's real data; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-5n6yu7xo]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 17 (CC BY 4.0)

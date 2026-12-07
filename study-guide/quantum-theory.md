@@ -16,7 +16,7 @@ theme: beige-decent-2
 - Write ground-state electron configurations, including noble-gas-core notation and the transition-metal exceptions.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-30nmxjpi]}}
 
 Chapter 2 drew the atom as electrons circling a nucleus on neat orbits and admitted, in a warning box, that the picture was useful and wrong. ==This chapter is the correction, and it arrives as a chain of experiments that each broke the previous model.==
 
@@ -544,7 +544,7 @@ Finally, confirm no two rows are identical — that is the Pauli exclusion princ
 :::
 ::::
 
-## Synthesis
+## Synthesis{{attrs[#blk-52s8ob7f]}}
 
 ==This chapter replaces a picture with a procedure. The planetary atom of Chapter 2 is gone; what remains is a set of orbitals, three numbers that identify one, a fourth for the electron's spin, and three rules that fill them — and that machinery predicts the electron configuration of nearly any atom.==
 
@@ -552,7 +552,7 @@ The route there was a chain of failures. Classical physics could not explain the
 
 Forwards, this is the most heavily reused chapter in the course. Chapter 8's periodic trends are patterns in valence configuration — atomic radius, ionization energy, and electron affinity all follow from how tightly the outermost electrons are held, which is what a configuration reports. Chapter 9's bonding is valence electrons being shared or transferred, and the octet rule is just "reach a noble-gas configuration." Chapter 10's molecular shapes come from counting valence electron pairs. Every one of those chapters begins by writing a configuration.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-2k9fc3qg]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
@@ -566,7 +566,7 @@ Forwards, this is the most heavily reused chapter in the course. Chapter 8's per
 | `assets/aufbau_diagonal_rule.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; released under this package's CC BY 4.0 license. |
 | `assets/orbital_filling_h_to_ne.svg` | — (self-generated, matplotlib) | CC BY 4.0 | Self-generated with matplotlib; released under this package's CC BY 4.0 license. |
 
-## About this chapter
+## About this chapter{{attrs[#blk-3u3hv24m]}}
 
 :::info
 **Reference:** Yu Wang's General Chemistry Lecture Notes, Chapter 7 (CC BY 4.0)
